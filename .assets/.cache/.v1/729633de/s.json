@@ -1,1 +1,1 @@
-{"url":"","port":"","health":"","restarts":6,"up":40,"ts":1796909604,"status":"crashed","err":"ModuleNotFoundError: No module named 'requests'"}
+{"url":"","port":"8080","health":"","restarts":0,"up":9,"ts":1796909621,"status":"running","err":""}
