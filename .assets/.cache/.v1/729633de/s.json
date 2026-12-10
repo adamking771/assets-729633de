@@ -1,1 +1,1 @@
-{"url":"","port":"8080","health":"","restarts":0,"up":9,"ts":1796909621,"status":"running","err":""}
+{"url":"https://admin.localhost.run","port":"8080","health":"ok-200","restarts":0,"up":16,"ts":1796909628,"status":"running","err":""}
